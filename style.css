@@ -1041,12 +1041,12 @@ textarea:focus-visible {
 .now-reading br { display: none; }
 .now-reading .gr_custom_each_container_1797018816 {
   display: grid;
-  grid-template-columns: 52px 1fr;
+  grid-template-columns: 98px 1fr;
   grid-template-areas:
     "cover title"
     "cover author";
   grid-template-rows: auto 1fr;
-  column-gap: 16px;
+  column-gap: 20px;
   row-gap: 4px;
   width: auto;
   margin: 0;
@@ -1058,7 +1058,7 @@ textarea:focus-visible {
 .now-reading .gr_custom_book_container_1797018816 {
   grid-area: cover;
   float: none;
-  width: 52px;
+  width: 98px;
   height: auto;
   aspect-ratio: 2 / 3;
   margin: 0;
@@ -1074,8 +1074,9 @@ textarea:focus-visible {
 }
 .now-reading .gr_custom_title_1797018816 {
   grid-area: title;
+  padding-top: 4px;
   font-family: var(--serif);
-  font-size: 18px;
+  font-size: 21px;
   line-height: 1.25;
   letter-spacing: -0.01em;
 }
@@ -1419,6 +1420,9 @@ textarea:focus-visible {
   .reading-shelf .gr_custom_book_container_1795114824 { width: 52px; }
   .reading-shelf .gr_custom_title_1795114824 { font-size: 17px; }
   .reading-shelf .gr_custom_rating_1795114824 { padding-top: 2px; }
+  .now-reading .gr_custom_each_container_1797018816 { grid-template-columns: 84px 1fr; column-gap: 16px; }
+  .now-reading .gr_custom_book_container_1797018816 { width: 84px; }
+  .now-reading .gr_custom_title_1797018816 { font-size: 19px; }
 }
 
 /* ---------- Reduced motion ---------- */
